@@ -1,2 +1,3 @@
 # WAD.PRO
-This is WAD Project
+
+<b>This is WAD Project<b>
